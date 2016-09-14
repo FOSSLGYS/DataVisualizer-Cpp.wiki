@@ -29,7 +29,7 @@ Welcome to the DataVisualizer-Cpp wiki!
 ####MAC Users:
 
 1. Qt creator installation - Follow the steps from the following link:
-   http://stanford.edu/~rawatson/qt/mac_install_gifs/step1.html
+   https://web.stanford.edu/class/cs106b/qt-creator-mac.shtml
 
 2. Open the QT Creator IDE and go to File->Open_File_or_Project and browse to the cloned project and open the .PRO file (DataVisualizer-Cpp/DataVisualizer/DataVisualizer.pro -- Icon shows as PRO).
 
@@ -48,7 +48,7 @@ Welcome to the DataVisualizer-Cpp wiki!
 ####Windows Users:
 
 1. Qt Creator installation - Follow the steps from the following link:
-   http://stanford.edu/~rawatson/qt/windows_install/index.html
+   https://web.stanford.edu/class/cs106b/qt-creator-windows.shtml
 
 2.  Open the QT Creator IDE and go to File->Open_File_or_Project and browse to the cloned project and open the .PRO file (DataVisualizer-Cpp/DataVisualizer/DataVisualizer.pro -- Icon shows as PRO).
 
