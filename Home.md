@@ -62,7 +62,7 @@ Welcome to the DataVisualizer-Cpp wiki!
 
 7. You are good to go!! Have fun!
 
-If you run into any specific issues with installation/building the application, Internet is an excellent resource. We are also available for help on the [slack channel](https://fosslgys.slack.com/messages/datavizqtapp/)! You can send us an email at ghcfoss@gmail.com if you would like to be added to the channel.
+If you run into any specific issues with installation/building the application, Internet is an excellent resource. We are also available for help on the [slack channel](https://fosslygs.slack.com)! You can send us an email at fosslgys@gmail.com if you would like to be added to the channel.
 
 ###Step 5: Submitting Changes for the Project/Repository (pull request)
 
